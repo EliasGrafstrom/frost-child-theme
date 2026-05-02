@@ -1,0 +1,110 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/block.json",
+  "apiVersion": 2,
+  "name": "frost-child-theme/contact-form",
+  "title": "Contact Form",
+  "description": "A two-column contact form section with contact details.",
+  "category": "layout",
+  "icon": "email",
+  "keywords": ["contact", "form", "booking"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "BOKA ANDRÉ WICKSTRÖM"
+    },
+    "description": {
+      "type": "string",
+      "default": "Vill du boka André Wickström? Ring eller mejla Kulturaktiebolaget så hjälper vi dig."
+    },
+    "contactName": {
+      "type": "string",
+      "default": "Kulturaktiebolaget"
+    },
+    "contactPhone": {
+      "type": "string",
+      "default": "08-362221"
+    },
+    "contactEmail": {
+      "type": "string",
+      "default": "boka@kulturaktiebolaget.se"
+    },
+    "logoId": {
+      "type": "number"
+    },
+    "logoUrl": {
+      "type": "string"
+    },
+    "submitText": {
+      "type": "string",
+      "default": "Skicka till Kulturaktiebolaget"
+    },
+    "responseText": {
+      "type": "string",
+      "default": "Vi svarar vanligtvis inom 24-48 h."
+    },
+    "bookingLabel": {
+      "type": "string",
+      "default": "Jag vill boka"
+    },
+    "bookingPlaceholder": {
+      "type": "string",
+      "default": "Välj ett alternativ"
+    },
+    "bookingOptionStandup": {
+      "type": "string",
+      "default": "Standup"
+    },
+    "bookingOptionHost": {
+      "type": "string",
+      "default": "Konferencier"
+    },
+    "bookingOptionOther": {
+      "type": "string",
+      "default": "Annat"
+    },
+    "dateLabel": {
+      "type": "string",
+      "default": "Önskat datum"
+    },
+    "nameLabel": {
+      "type": "string",
+      "default": "Ditt namn"
+    },
+    "emailLabel": {
+      "type": "string",
+      "default": "Mejl"
+    },
+    "phoneLabel": {
+      "type": "string",
+      "default": "Telefon"
+    },
+    "cityLabel": {
+      "type": "string",
+      "default": "Ort"
+    },
+    "messageLabel": {
+      "type": "string",
+      "default": "Meddelande"
+    },
+    "messagePlaceholder": {
+      "type": "string",
+      "default": "Berätta mer"
+    },
+    "sectionBackground": {
+      "type": "string",
+      "default": "#b94db4"
+    },
+    "cardBackground": {
+      "type": "string",
+      "default": "#e3c7df"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["full"]
+  }
+}

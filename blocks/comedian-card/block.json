@@ -1,0 +1,37 @@
+{
+  "apiVersion": 2,
+  "name": "frost-child-theme/comedian-card",
+  "title": "Comedian Card",
+  "category": "media",
+  "icon": "id-alt",
+  "description": "A card displaying a comedian with image and name.",
+  "keywords": ["comedian", "card", "profile"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "comedianName": {
+      "type": "string",
+      "default": "Comedian Name"
+    },
+    "comedianRole": {
+      "type": "string",
+      "default": "Komiker"
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageId": {
+      "type": "number"
+    },
+    "linkUrl": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false
+  }
+}

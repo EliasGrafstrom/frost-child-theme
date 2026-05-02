@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/block.json",
+  "apiVersion": 2,
+  "name": "frost-child-theme/teaser-block",
+  "title": "Teaser Block",
+  "description": "A dark full-width teaser section with heading and two linked video cards.",
+  "category": "layout",
+  "icon": "video-alt3",
+  "keywords": ["teaser", "video", "media"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Full fart med en publikmagnet av högsta klass"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "headingColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "teaser1YouTubeUrl": {
+      "type": "string"
+    },
+    "teaser2YouTubeUrl": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["full"]
+  }
+}

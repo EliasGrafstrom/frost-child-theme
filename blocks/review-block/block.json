@@ -1,0 +1,76 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/block.json",
+  "apiVersion": 2,
+  "name": "frost-child-theme/review-block",
+  "title": "Review Block",
+  "description": "A full-width section with heading and three review quotes.",
+  "category": "layout",
+  "icon": "format-quote",
+  "keywords": ["review", "quote", "testimonial"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Vad säger andra om Melody Farshin?"
+    },
+    "sectionBackground": {
+      "type": "string",
+      "default": "#39bfd0"
+    },
+    "quote1Text": {
+      "type": "string",
+      "default": "»Med kast mellan olika världar och halsbrytande jämförelser tar hon ut svängarna, men med kärlek – och hon får med sig publiken.«"
+    },
+    "quote1Author": {
+      "type": "string",
+      "default": "Lena Svensson"
+    },
+    "quote1Source": {
+      "type": "string",
+      "default": "barometern.se"
+    },
+    "quote1Url": {
+      "type": "string",
+      "default": "#"
+    },
+    "quote2Text": {
+      "type": "string",
+      "default": "»...om inte de här böckerna kan få ungdomar att börja läsa, då kan inget göra det.«"
+    },
+    "quote2Author": {
+      "type": "string",
+      "default": "Jenny Högström"
+    },
+    "quote2Source": {
+      "type": "string",
+      "default": "Aftonbladet"
+    },
+    "quote2Url": {
+      "type": "string",
+      "default": "#"
+    },
+    "quote3Text": {
+      "type": "string",
+      "default": "»Melody Farshin äger scenen.«"
+    },
+    "quote3Author": {
+      "type": "string",
+      "default": "Dagens Nyheter"
+    },
+    "quote3Source": {
+      "type": "string",
+      "default": ""
+    },
+    "quote3Url": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["full"]
+  }
+}

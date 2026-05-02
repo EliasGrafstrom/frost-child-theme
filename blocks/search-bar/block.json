@@ -1,0 +1,16 @@
+{
+  "apiVersion": 2,
+  "name": "frost-child-theme/search-bar",
+  "title": "Search Bar",
+  "category": "widgets",
+  "icon": "search",
+  "description": "White search bar for the site.",
+  "keywords": ["search", "white", "bar"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "supports": {
+    "html": false
+  }
+}

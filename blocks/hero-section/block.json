@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/block.json",
+  "apiVersion": 2,
+  "name": "frost-child-theme/hero-section",
+  "title": "Hero Section",
+  "description": "A full-width hero section with text and image",
+  "category": "layout",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "ANDRÉ WICKSTRÖM"
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "STANDUP"
+    },
+    "description": {
+      "type": "string",
+      "default": "Hans humor är smart, kvick och full av övernaskningar – och förmågan att kombinera olika kulturella influenser skapar en humor som når långt över landsgränserna."
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Boka André Wickström"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#DA3FA8"
+    },
+    "imageId": {
+      "type": "number"
+    },
+    "imageUrl": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["full"]
+  },
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php"
+}

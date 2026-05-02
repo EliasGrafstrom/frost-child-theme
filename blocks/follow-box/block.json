@@ -1,0 +1,50 @@
+{
+  "apiVersion": 2,
+  "name": "frost-child-theme/follow-box",
+  "title": "Follow Box",
+  "category": "widgets",
+  "icon": "share",
+  "description": "A follow section with social media links",
+  "keywords": ["follow", "social", "links"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Näyttää myös suomeksi"
+    },
+    "description": {
+      "type": "string",
+      "default": "André Wickström tekee standupa sekä ruotsikel että suomeksi."
+    },
+    "boxTitle": {
+      "type": "string",
+      "default": "Följ André Wickström"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#E8B4D9"
+    },
+    "websiteUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "youtubeUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "instagramUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "facebookUrl": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false
+  }
+}

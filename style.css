@@ -1,0 +1,175 @@
+/*
+Theme Name: Frost Child Theme
+Template: frost
+Version: 1.0.0
+Text Domain: frost-child-theme
+*/
+
+/* Search Input Styles */
+.is-form-style input.is-search-input {
+  background: #ffffff;
+  background-image: none !important;
+  color: #111111;
+  padding: 12px 16px 12px 40px;
+  margin: 0;
+  outline: 0 !important;
+  font-size: 14px !important;
+  height: 44px;
+  min-height: 0;
+  line-height: 1;
+  border-radius: 999px;
+  border: 1px solid #e5e5e5 !important;
+  font-family: inherit;
+  width: 100%;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  appearance: none;
+  -webkit-appearance: none;
+  -webkit-border-radius: 999px;
+}
+
+.is-form-style input.is-search-input::placeholder {
+  color: #9a9a9a;
+}
+
+.is-form-style input.is-search-input:focus {
+  outline: 2px solid #111111 !important;
+  outline-offset: 2px;
+  background-color: #ffffff;
+}
+
+.frost-alphabet-filter {
+  margin: 20px auto 0;
+  max-width: 100%;
+  padding: 0 16px;
+  width: 100%;
+}
+
+.frost-alphabet-filter + .is-form-style,
+.is-form-style + .frost-alphabet-filter {
+  margin-top: 0;
+}
+
+.wp-block-shortcode {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.wp-block-shortcode .frost-alphabet-filter {
+  margin: 0;
+  flex: 0 1 auto;
+}
+
+.wp-block-shortcode .is-form-style {
+  flex: 1 1 350px;
+  min-width: 0;
+}
+
+.frost-alphabet-filter__inner {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  padding: 4px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  overflow-x: auto;
+}
+
+.frost-alphabet-filter__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background-color: #f5f5f5;
+  color: #5a5a5a;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.frost-alphabet-filter__link:hover,
+.frost-alphabet-filter__link:focus-visible {
+  background-color: #ececec;
+  color: #4b4b4b;
+  border-color: #e0e0e0;
+}
+
+.frost-alphabet-filter__link.is-active {
+  background-color: #efefef;
+  color: #4b4b4b;
+  border-color: #dcdcdc;
+}
+
+@media (max-width: 640px) {
+  .frost-alphabet-filter__inner {
+    gap: 6px;
+    padding: 6px;
+    border-radius: 22px;
+  }
+
+  .frost-alphabet-filter__link {
+    min-width: 30px;
+    height: 30px;
+    padding: 0 9px;
+    font-size: 13px;
+  }
+
+  .wp-block-shortcode {
+    flex-direction: column;
+  }
+
+  .wp-block-shortcode .frost-alphabet-filter {
+    order: 1;
+  }
+
+  .wp-block-shortcode .is-form-style {
+    order: 2;
+    flex-basis: 100%;
+  }
+}
+.frost-comedian-results {
+  width: 100%;
+  max-width: 1120px;
+  margin: 24px auto 0;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.frost-comedian-results .wp-block-frost-child-theme-comedian-card {
+  width: 100%;
+}
+
+.frost-comedian-results__empty {
+  margin: 24px auto 0;
+  padding: 0 16px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .frost-comedian-results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .frost-comedian-results {
+    grid-template-columns: 1fr;
+  }
+}

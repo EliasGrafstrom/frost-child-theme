@@ -1,0 +1,88 @@
+/* Comedian Card Block Styles */
+.wp-block-frost-child-theme-comedian-card {
+	width: 100%;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card {
+	position: relative;
+	width: 100%;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__link {
+	display: block;
+	text-decoration: none;
+	color: inherit;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__image-wrapper {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 4 / 5;
+	border-radius: 8px;
+	overflow: hidden;
+	background: #e5e5e5;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__image {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__placeholder {
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(135deg, #f0f0f0 0%, #e5e5e5 100%);
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__overlay {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	padding: 24px 20px;
+	background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 60%, transparent 100%);
+	color: #ffffff;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__name {
+	margin: 0;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #ffffff;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__role {
+	margin: 4px 0 0;
+	font-size: 14px;
+	font-weight: 400;
+	color: rgba(255, 255, 255, 0.9);
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover effect */
+.wp-block-frost-child-theme-comedian-card .comedian-card__link:hover .comedian-card__image-wrapper,
+.wp-block-frost-child-theme-comedian-card .comedian-card__image-wrapper:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__link:hover .comedian-card__overlay {
+	background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.5) 60%, transparent 100%);
+}
+
+/* Focus state for accessibility */
+.wp-block-frost-child-theme-comedian-card .comedian-card__link:focus {
+	outline: 2px solid #111111;
+	outline-offset: 4px;
+	border-radius: 8px;
+}
+
+.wp-block-frost-child-theme-comedian-card .comedian-card__link:focus-visible {
+	outline: 2px solid #111111;
+	outline-offset: 4px;
+}

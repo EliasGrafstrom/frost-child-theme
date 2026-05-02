@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.0/block.json",
+  "apiVersion": 2,
+  "name": "frost-child-theme/about-block",
+  "title": "About Block",
+  "description": "Two alternating rows with YouTube embeds and descriptive text.",
+  "category": "layout",
+  "icon": "welcome-learn-more",
+  "keywords": ["about", "video", "story"],
+  "textdomain": "frost-child-theme",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "sectionBackground": {
+      "type": "string",
+      "default": "#c5e9ef"
+    },
+    "titleColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#000000"
+    },
+    "row1YouTubeUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "row1Title": {
+      "type": "string",
+      "default": "Föreläsningar med energi och inspiration"
+    },
+    "row1Description": {
+      "type": "string",
+      "default": "Som föreläsare har Melody Farshin inspirerat och engagerat tusentals människor med ämnen som handlar om allt från identitet till prestation och personlig utveckling – alltid med värme och humor som verktyg för att få budskapet att landa."
+    },
+    "row2YouTubeUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "row2Title": {
+      "type": "string",
+      "default": "Skrattet stannar kvar och tankarna växer"
+    },
+    "row2Description": {
+      "type": "string",
+      "default": "Som ståuppkomiker har hon synts både på de stora scenerna och i TV, vunnit publikens hjärtan och fått kritikernas respekt för sin skarpa, roliga och träffsäkra stil. Melody Farshin levererar humor med både hjärta och hjärna."
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["full"]
+  }
+}
